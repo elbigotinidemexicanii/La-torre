@@ -1,0 +1,76 @@
+<resources>
+    <string name="app_name">La Torre</string>
+    <string name="chapter_one">Capítulo 1</string>
+    <string name="disclaimer_title">Aviso de contenido</string>
+    <string name="disclaimer_body">Esta experiencia aborda temas sensibles relacionados con entornos familiares difíciles y el alcoholismo desde la perspectiva de un niño. No contiene violencia gráfica ni morbo; su tensión es psicológica y atmosférica.</string>
+    <string name="disclaimer_mic_title">Calibración del micrófono</string>
+    <string name="disclaimer_mic_granted">Micrófono activo. Mantén el silencio cerca de ella.</string>
+    <string name="disclaimer_mic_prompt">Permite el micrófono para una experiencia más tensa, o juega usando solo el botón de aguantar la respiración.</string>
+    <string name="disclaimer_skip">Continuar</string>
+    <string name="disclaimer_allow_mic">Activar micrófono</string>
+    <string name="disclaimer_no_mic">Jugar sin micrófono</string>
+
+    <string name="menu_play">Jugar</string>
+    <string name="menu_continue">Continuar</string>
+    <string name="menu_options">Opciones</string>
+    <string name="menu_exit">Salir</string>
+    <string name="menu_tagline">Una casa donde el silencio es tu único escondite</string>
+
+    <string name="options_title">Opciones</string>
+    <string name="options_audio_mic">Audio y Micrófono</string>
+    <string name="options_mic_enabled">Detectar micrófono</string>
+    <string name="options_mic_sensitivity">Sensibilidad del micrófono</string>
+    <string name="options_volume">Volumen general</string>
+    <string name="options_haptics">Vibración háptica</string>
+    <string name="options_display">Pantalla y Filtros</string>
+    <string name="options_aspect_ratio">Relación de aspecto</string>
+    <string name="options_aspect_16_9">16:9 Moderna</string>
+    <string name="options_aspect_4_3">4:3 Retro</string>
+    <string name="options_filter">Filtro visual</string>
+    <string name="options_filter_normal">Normal</string>
+    <string name="options_filter_bw">Blanco y Negro</string>
+    <string name="options_filter_sepia">Sepia</string>
+    <string name="options_vhs">Efecto VHS / Estática</string>
+    <string name="options_grain">Grano de película</string>
+    <string name="options_controls">Controles</string>
+    <string name="options_controls_summary">Táctil: joystick izq. · desliza der. cámara · botones de acción.\nTeclado: WASD · Shift correr · C agachar · E interactuar · Espacio aire.\nControl: stick izq./der. · A interactuar · B agachar · L1 correr · R1 aire.</string>
+    <string name="options_close">Listo</string>
+
+    <string name="floor_2_name">Piso 2 · Dormitorios</string>
+    <string name="floor_1_name">Piso 1 · Sala y Cocina</string>
+    <string name="floor_basement_name">Sótano</string>
+
+    <string name="obj_floor_2">Baja las escaleras sin ser visto</string>
+    <string name="obj_floor_1_key">Encuentra la llave del sótano</string>
+    <string name="obj_floor_1_door">Abre la puerta del sótano y baja</string>
+    <string name="obj_basement">Llega hasta el espejo al fondo</string>
+
+    <string name="btn_run">Correr</string>
+    <string name="btn_crouch">Agachar</string>
+    <string name="btn_stand">Parar</string>
+    <string name="btn_hide">Esconder</string>
+    <string name="btn_exit_hide">Salir</string>
+    <string name="btn_interact">Usar</string>
+    <string name="btn_hold_breath">Aire</string>
+    <string name="btn_resume">Reanudar</string>
+    <string name="btn_restart_floor">Reintentar piso</string>
+    <string name="btn_main_menu">Menú principal</string>
+
+    <string name="pause_title">Pausa</string>
+    <string name="caught_title">Te encontró</string>
+    <string name="caught_subtitle">«Hijo… ¿por qué te escondes de mí?»</string>
+
+    <string name="epilogue_arrive">Ya llegué</string>
+    <string name="cliffhanger_whisper">Hijo, escóndete</string>
+    <string name="credits_end">Capítulo 1 · Fin</string>
+    <string name="credits_continue">Continuará…</string>
+    <string name="credits_sub">Mateo · Elena · Martín · Leo</string>
+    <string name="btn_replay">Volver a jugar</string>
+
+    <string name="cd_pause">Abrir menú de pausa</string>
+    <string name="cd_mic_level">Nivel de ruido detectado</string>
+    <string name="cd_item_key">Llave del sótano recogida</string>
+    <string name="cd_item_slippers">Pantuflas suaves equipadas</string>
+    <string name="cd_item_coat">Abrigo oscuro equipado</string>
+    <string name="cd_menu_art">Escena de La Torre: Mateo escondido bajo la escalera mientras Elena y su sombra acechan</string>
+</resources>

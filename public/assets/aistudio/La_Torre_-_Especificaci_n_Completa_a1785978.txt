@@ -1,0 +1,234 @@
+================================================================================
+                    DOCUMENTO DE DISEÑO Y ESPECIFICACIÓN TÉCNICA
+                             PROYECTO: "LA TORRE"
+                                 (CAPÍTULO 1)
+================================================================================
+
+NOTA PARA LA IA / DESARROLLADOR:
+Este documento contiene la historia exacta, personajes, mecánicas y requisitos
+técnicos para convertir el juego "La Torre" en un proyecto funcional (listo
+para empaquetar en .zip y compilar a APK de Android mediante GitHub Actions).
+Respeta fielmente la narrativa y el tono psicológico/doméstico del autor.
+
+
+--------------------------------------------------------------------------------
+1. PREMISA Y TEMÁTICA
+--------------------------------------------------------------------------------
+- Género: Terror psicológico en primera persona / sigilo doméstico.
+- Tema central: El miedo que sienten los hijos hacia sus padres cuando están en
+  estado de ebriedad. Es un terror crudo, real y atmosférico (sin violencia
+  explícita ni morbo gratuito; todo se apoya en la tensión, el sonido, la
+  sombra y la percepción infantil).
+- Aviso inicial (Disclaimer): Pantalla breve al abrir el juego advirtiendo
+  sobre temas sensibles relacionados con entornos familiares difíciles y
+  alcoholismo.
+
+
+--------------------------------------------------------------------------------
+2. PERSONAJES (NOMBRES Y ROLES)
+--------------------------------------------------------------------------------
+(Nota: Los nombres se pueden ajustar después si el autor lo desea).
+
+- MATEO (El Niño / Protagonista del Capítulo 1):
+  * Un niño pequeño (aprox. 6-7 años). Frágil, rápido para escabullirse en
+    espacios reducidos y dependiente del sigilo para sobrevivir en "La Torre".
+
+- ELENA (La Madre / Amenaza del Capítulo 1):
+  * Físicamente se ve completamente humana y normal (pelo despeinado, ropa de
+    casa).
+  * Su verdadera forma de terror es su SOMBRA proyectada en paredes y suelo,
+    que se estira como un monstruo gigante y deforme.
+  * Usa una voz falsa y dulce para engañar a Mateo mientras lo busca.
+
+- MARTÍN (El Padre / Amenaza del Capítulo 2 - Aparece al final):
+  * Solo se ve como una silueta negra completamente oscura contra la luz de la
+    calle en la escena final del Capítulo 1.
+  * Su llegada representa el inicio de un ciclo aún más peligroso.
+
+- LEO (El Bebé / Protagonista del Capítulo 2):
+  * Hermano menor de Mateo (mencionado/visto al final como cambio de cámara y
+    perspectiva en el arranque del Capítulo 2).
+
+
+--------------------------------------------------------------------------------
+3. HISTORIA COMPLETA - CAPÍTULO 1
+--------------------------------------------------------------------------------
+- Escenario: "La Torre", una casa estirada verticalmente hacia arriba donde
+  Mateo debe moverse por los pisos y esconderse debajo de cualquier cosa (cama,
+  mesa, clóset, lavadora, muebles) para evitar que Elena (su mamá) lo encuentre
+  mientras está en estado de ebriedad.
+
+- Voz Falsa y Detección de Micrófono:
+  * Elena habla con una voz simulada (pre-generada con IA/TTS en audios cortos
+    + subtítulos en pantalla), fingiendo ser una mamá buena y dulce, cuando en
+    realidad representa el peligro.
+  * El juego detecta el micrófono del dispositivo: si el jugador respira o hace
+    el más mínimo ruido, Elena lo detecta, dice en voz dulce y escalofriante:
+    "Hijo, no te preocupes..." y se acerca muy despacio hacia el escondite,
+    generando el susto principal.
+
+- El Objetivo y el Clímax (El Sótano y el Espejo):
+  * La única manera de ganar el Capítulo 1 es bajar hasta el sótano y ponerse
+    enfrente de un espejo.
+  * Justo cuando Elena se acerca a Mateo en el sótano, se revela/abre el
+    espejo. Elena ve su reflejo, se da cuenta de que es un desastre, le da pena
+    de sí misma y, por obra de la nada, la sombra monstruosa desaparece y ella
+    se recompone a su forma normal de mamá.
+
+- Escena Final (Epílogo del Capítulo 1):
+  * Elena aparece cargando a Mateo en sus brazos, ya más tranquila.
+  * Se escucha un toque en la puerta principal de la entrada de la casa.
+  * Elena baja a Mateo al suelo y le dice: "Voy a ver quién toca, espérame
+    aquí".
+  * La cámara cambia al ángulo de Elena mientras camina a abrir la puerta.
+  * Al abrirla, entra una luz muy iluminada desde la calle, mostrando un fondo
+    tranquilo como de una ciudad bonita.
+  * En medio de esa luz aparece la silueta negra completamente oscura de Martín
+    (el papá) y un texto limpio en pantalla que dice: "Ya llegué".
+
+- Gancho para el Capítulo 2 (Solo escena de cierre / Cliffhanger):
+  * Por ahora solo se desarrollará el Capítulo 1, pero termina con este gancho:
+  * En el momento en que la sombra de Martín entra a la casa, la cámara cambia
+    al punto de vista del bebé (Leo), el personaje que el jugador manejaría en
+    el Capítulo 2.
+  * Se escuchan muebles moviéndose con fuerza (sugiriendo el conflicto) y la
+    voz de Elena llorando mientras dice: "Hijo, escóndete".
+  * Corte a negro: "Capítulo 1 - Fin / Continuará...".
+
+
+--------------------------------------------------------------------------------
+4. DISEÑO DE NIVELES / FLUJO DE ESCENAS (PARA LA IA)
+--------------------------------------------------------------------------------
+1. Pantalla de Disclaimer y Calibración de Micrófono (3 segundos).
+2. Menú Principal (Fondo oscuro/estático de la casa, botones: Jugar, Opciones,
+   Salir).
+3. Piso 2 (Dormitorios - Tutorial de sigilo): Aprender a moverse, agacharse,
+   esconderse bajo la cama/clóset y probar la mecánica de respiración.
+4. Piso 1 (Sala / Cocina): Más muebles para esconderse, pisos de madera que
+   crujen y una llave/interruptor necesario para abrir la puerta del sótano.
+5. Sótano (Clímax): Zona más oscura y cerrada con un solo foco parpadeante y el
+   espejo al fondo. Secuencia de transformación de la sombra.
+6. Cinemática Final (Puerta principal, silueta de Martín, "Ya llegué").
+7. Gancho Capítulo 2 (Vista del bebé Leo, muebles golpeándose, "Hijo,
+   escóndete", créditos cortos).
+
+
+--------------------------------------------------------------------------------
+5. INTELIGENCIA ARTIFICIAL (ESTADOS DE ELENA)
+--------------------------------------------------------------------------------
+- Estado PATRULLA: Camina por los pisos de forma irregular, revisando esquinas.
+- Estado SOSPECHA (Nivel 1 de micrófono / ruido leve): Se detiene, gira hacia
+  el origen del sonido, reproduce frase dulce ("Hijo, no te preocupes...") y
+  camina muy despacio hacia el escondite.
+- Estado ALERTA / PERSECUCIÓN (Nivel 2 de micrófono / ruido fuerte o vista
+  directa): Avanza rápido hacia Mateo. La sombra en las paredes se agranda y la
+  vibración háptica aumenta.
+- Estado RETORNO: Si no encuentra a Mateo tras unos segundos, murmura una frase
+  y vuelve a patrullar.
+
+
+--------------------------------------------------------------------------------
+6. MECÁNICAS DE JUEGO
+--------------------------------------------------------------------------------
+- Sigilo y Escondites: Meterse debajo de camas, mesas, clósets o lavadora. Punto
+  de vista limitado (ver los pies pasando cerca).
+- Sistema de Micrófono (RECORD_AUDIO):
+  * Nivel 1 (Respiración / susurro leve): Activa la voz falsa y acercamiento
+    lento.
+  * Nivel 2 (Ruido fuerte / golpe): Alerta máxima / persecución.
+  * Control deslizable (slider) de sensibilidad en Opciones y botón para
+    desactivar el micrófono si el jugador prefiere jugar solo con el botón de
+    "Aguantar respiración".
+- Interacción, Objetos y Ropa: Recoger objetos clave (llaves, interruptores) y
+  ropa/accesorios del personaje que influyan en el sigilo (por ejemplo, calzado
+  suave para hacer menos ruido al caminar o prendas visibles en la oscuridad).
+- Movimiento: Caminar, agacharse, correr (con barra de energía/respiración que
+  hace más ruido si se abusa), interactuar y aguantar la respiración.
+
+
+--------------------------------------------------------------------------------
+7. CONTROLES MULTIPLATAFORMA Y ORIENTACIÓN
+--------------------------------------------------------------------------------
+- Orientación de pantalla: Estricto modo HORIZONTAL (Landscape).
+- Soporte completo de entrada:
+  * Touch (Celular/Tablet): Botones ergonómicos, semitransparentes y bien
+    ubicados:
+    - Joystick virtual izquierdo (mover).
+    - Botón derecho para Correr.
+    - Botón para Agacharse / Esconderse.
+    - Botón de Interactuar (puertas, objetos, espejo).
+    - Botón de Aguantar la respiración.
+  * Gamepad / Control (Bluetooth/USB): Stick izq. mover, stick der. cámara,
+    A/X interactuar, B/Círculo agacharse, L1/L3 correr, R1 aguantar aire.
+  * Teclado y Mouse: WASD mover, Mouse cámara, Shift correr, Ctrl/C agacharse,
+    E interactuar, Espacio/Click aguantar aire.
+
+
+--------------------------------------------------------------------------------
+8. GRÁFICOS, MODELOS 3D, ILUMINACIÓN Y ATMÓSFERA
+--------------------------------------------------------------------------------
+- Modelos 3D con plan de respaldo (Fallback):
+  * Priorizar modelos 3D estilizados.
+  * IMPORTANTE: Si generar modelos 3D complejos causa errores de compilación,
+    pesos excesivos o se ven feos, usar un estilo "Low-Poly / Bloques cuadrados
+    bien hechos" (estilo retro/indie bien iluminado con texturas limpias), que
+    se vea intencional, estético y corra fluido en cualquier Android.
+- Iluminación y Sombreado (Clave en terror):
+  * Sombras dinámicas o proyectadas para que la sombra monstruosa de Elena se
+    alargue dramáticamente en las paredes y el suelo con cada lámpara o foco.
+  * Oscuridad profunda contrastada con luces cálidas o parpadeantes y niebla
+    ligera (fog).
+- Texturas y Menú: Madera vieja, papel tapiz gastado, concreto en el sótano y
+  menú minimalista oscuro con opciones completas.
+
+
+--------------------------------------------------------------------------------
+9. ASPECTO DE PANTALLA Y FILTROS VISUALES (CONFIGURABLES)
+--------------------------------------------------------------------------------
+- Relación de aspecto (Aspect Ratio):
+  * 16:9 (Pantalla completa moderna).
+  * 4:3 (Formato cuadrado antiguo de televisión vieja / retro).
+- Filtros visuales seleccionables en Opciones:
+  * Normal (Color cinematográfico oscuro/frío).
+  * Blanco y Negro (Alto contraste tipo cine clásico de terror).
+  * Sepia (Tono envejecido/recuerdo).
+  * Extras opcionales: Efecto VHS / estática ligera y grano de película (Film
+    Grain) para potenciar el estilo retro en 4:3.
+
+
+--------------------------------------------------------------------------------
+10. DISEÑO DE SONIDO Y AUDIO
+--------------------------------------------------------------------------------
+- Audio 3D / Direccional para saber por dónde se acerca Elena.
+- Sonidos obligatorios (en formato .ogg o .wav ligeros):
+  * Ambiente constante de casa vieja (madera crujiendo, viento, zumbido bajo).
+  * Pasos humanos pesados que cambian según el piso.
+  * Respiración agitada / monstruosa de la sombra cuando está cerca.
+  * Voces cortas pre-grabadas para la voz dulce/falsa de Elena ("Hijo, no te
+    preocupes...", "Sé que estás aquí...", etc.) con subtítulos en pantalla.
+  * Efectos de interacción: puertas, escondites, tres golpes secos en la puerta
+    de madera en el final, muebles arrastrándose y llanto en el gancho del
+    Capítulo 2.
+
+
+--------------------------------------------------------------------------------
+11. EXTRAS DE PULIDO Y ESTRUCTURA TÉCNICA (ANDROID / GITHUB)
+--------------------------------------------------------------------------------
+- Vibración háptica (Haptics): Latidos suaves en el celular cuando la sombra
+  está cerca del escondite.
+- Viñeta de tensión: Bordes oscuros palpitantes al aguantar la respiración.
+- Checkpoints automáticos por piso.
+- Permisos AndroidManifest.xml requeridos:
+  * android.permission.RECORD_AUDIO (para el micrófono).
+  * android.permission.VIBRATE (para el latido háptico).
+- Arquitectura ligera recomendada (para compilar sin errores en GitHub Actions):
+  * Mantener todos los audios pre-generados en res/raw o assets (NO meter IA de
+    voz en tiempo real dentro del APK).
+  * Separar carpetas limpias: /scenes, /scripts, /assets/audio, /assets/models,
+    /assets/textures, /ui.
+  * Incluir archivo de workflow (.github/workflows/build.yml) listo para
+    generar el APK debug/release automáticamente.
+
+================================================================================
+                          FIN DEL DOCUMENTO - LA TORRE
+================================================================================

@@ -1,0 +1,6 @@
+{
+  "name": "La Torre",
+  "description": "Juego de terror psicológico y sigilo doméstico en primera persona. Capítulo 1: escapa en silencio de la sombra de Elena y llega hasta el espejo del sótano.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
