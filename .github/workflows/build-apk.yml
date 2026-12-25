@@ -23,20 +23,18 @@ jobs:
       - name: Setup Gradle
         uses: gradle/actions/setup-gradle@v4
 
-      - name: Ensure debug keystore exists
+            - name: Ensure debug keystore exists
         run: |
-          generate_ks() {
-            local target="$1"
-            mkdir -p "$(dirname "$target")"
-            if [ ! -f "$target" ]; then
-              keytool -genkeypair -v \
-                -keystore "$target" \
-                -storepass android \
-                -alias androiddebugkey \
-                -keypass android \
-                -keyalg RSA -keysize 2048 -validity 10000 \
-                -dname "CN=Android Debug,O=Android,C=US"
-            fi
+          if [ ! -f debug.keystore ]; then
+            keytool -genkeypair -v \
+              -keystore debug.keystore \
+              -storepass android \
+              -alias androiddebugkey \
+              -keypass android \
+              -keyalg RSA -keysize 2048 -validity 10000 \
+              -dname "CN=Android Debug,O=Android,C=US"
+          fi
+
           }
           generate_ks "La-torre/debug.keystore"
           generate_ks "La-torre/La-torre/debug.keystore"
