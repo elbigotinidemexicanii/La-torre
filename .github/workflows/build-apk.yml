@@ -37,14 +37,28 @@ jobs:
           fi
 
       - name: Grant execute permission for gradlew
-        run: chmod +x La-torre/gradlew
+        run: |
+          if [ -f gradlew ]; then
+            chmod +x gradlew
+          elif [ -f La-torre/gradlew ]; then
+            chmod +x La-torre/gradlew
+          else
+            find . -maxdepth 3 -name gradlew -exec chmod +x {} +
+          fi
 
       - name: Build Debug APK
-        working-directory: La-torre
-        run: ./gradlew assembleDebug
+        run: |
+          if [ -f gradlew ]; then
+            ./gradlew assembleDebug
+          elif [ -f La-torre/gradlew ]; then
+            (cd La-torre && ./gradlew assembleDebug)
+          else
+            echo "No se encontró gradlew"
+            exit 1
+          fi
 
       - name: Upload Debug APK
         uses: actions/upload-artifact@v4
         with:
           name: la-torre-debug-apk
-          path: La-torre/app/build/outputs/apk/debug/*.apk
+          path: "**/outputs/apk/debug/*.apk"
