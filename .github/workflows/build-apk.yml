@@ -10,9 +10,6 @@ on:
 jobs:
   build:
     runs-on: ubuntu-latest
-    defaults:
-      run:
-        working-directory: La-torre
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -28,10 +25,10 @@ jobs:
 
       - name: Ensure debug keystore exists
         run: |
-          mkdir -p app
-          if [ ! -f debug.keystore ]; then
+          mkdir -p La-torre/app
+          if [ ! -f La-torre/debug.keystore ]; then
             keytool -genkeypair -v \
-              -keystore debug.keystore \
+              -keystore La-torre/debug.keystore \
               -storepass android \
               -alias androiddebugkey \
               -keypass android \
@@ -40,9 +37,10 @@ jobs:
           fi
 
       - name: Grant execute permission for gradlew
-        run: chmod +x gradlew
+        run: chmod +x La-torre/gradlew
 
       - name: Build Debug APK
+        working-directory: La-torre
         run: ./gradlew assembleDebug
 
       - name: Upload Debug APK
