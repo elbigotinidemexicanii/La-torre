@@ -25,16 +25,21 @@ jobs:
 
       - name: Ensure debug keystore exists
         run: |
-          mkdir -p La-torre/app
-          if [ ! -f La-torre/debug.keystore ]; then
-            keytool -genkeypair -v \
-              -keystore La-torre/debug.keystore \
-              -storepass android \
-              -alias androiddebugkey \
-              -keypass android \
-              -keyalg RSA -keysize 2048 -validity 10000 \
-              -dname "CN=Android Debug,O=Android,C=US"
-          fi
+          generate_ks() {
+            local target="$1"
+            mkdir -p "$(dirname "$target")"
+            if [ ! -f "$target" ]; then
+              keytool -genkeypair -v \
+                -keystore "$target" \
+                -storepass android \
+                -alias androiddebugkey \
+                -keypass android \
+                -keyalg RSA -keysize 2048 -validity 10000 \
+                -dname "CN=Android Debug,O=Android,C=US"
+            fi
+          }
+          generate_ks "La-torre/debug.keystore"
+          generate_ks "La-torre/La-torre/debug.keystore"
 
       - name: Grant execute permission for gradlew
         run: |
